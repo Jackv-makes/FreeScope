@@ -18,17 +18,9 @@ ready-to-flash FreeScope image is in [releases](https://github.com/Jackv-makes/F
 
 ## Disclaimer
 
-I am not a firmware engineer and this is a hobby project. It has been checked
-against an emulator of the chip and flashed and used on a real unit, but it
-hasn't had much testing beyond my own, so treat it as rough. When I say the
-branding is stripped I mean "nothing I could find," not "nothing" — I can't
-promise I caught every byte. Flashing replaces the firmware on your device; if it
-bricks the magnifier, that is on you. The update path is the stock one (a file on
-the USB drive), and the loader falls back to the factory code if our part doesn't
-check out.
+I am not a firmware engineer and this is a hobby project. It has been checked against an emulator of the chip and flashed and used on a real unit, but it hasn't had much testing beyond my own, so treat it as rough. When I say the branding is stripped I mean "nothing I could find," not "nothing" — I can't promise I caught every byte. Use it at your own risk. Flashing replaces the firmware on your device; if it bricks or otherwise damages the magnifier, or causes any other problem, that is on you. I take no responsibility for any damage, loss or other issues, and I am under no obligation to provide support or to help you troubleshoot. The update path is the stock one (a file on the USB drive), and the loader falls back to the factory code if our part doesn't check out — but no promises.
 
-The documentation and a lot of the code were written with AI help. I've gone
-over it, but if the text and the firmware disagree, trust the firmware.
+The documentation and a lot of the code were written with AI help. I've gone over it, but if the text and the firmware disagree, trust the firmware.
 
 ## What you need
 
