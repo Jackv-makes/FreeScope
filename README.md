@@ -13,7 +13,7 @@ with its own name and logo instead of the seller's.
 
 It is not a fresh firmware: it's the stock firmware with the branding rewritten
 and our code added in the spare room on the chip, everything else left alone. A
-ready-to-flash FreeScope image is in [releases](releases/) — copy it on and go
+ready-to-flash FreeScope image is in [releases](https://github.com/Jackv-makes/FreeScope/releases/latest) — copy it on and go
 (see [Flashing](#flashing)).
 
 ## Disclaimer
@@ -33,18 +33,18 @@ over it, but if the text and the firmware disagree, trust the firmware.
 ## What you need
 
 - The magnifier. Plugging it into USB shows a small drive.
-- The `gp_cardvr_upgrade.bin` from [releases](releases/).
+- The `gp_cardvr_upgrade.bin` from [releases](https://github.com/Jackv-makes/FreeScope/releases/latest).
 
 ## Flashing
 
-Copy the `gp_cardvr_upgrade.bin` from [releases](releases/) to the root of the
+Copy the `gp_cardvr_upgrade.bin` from [releases](https://github.com/Jackv-makes/FreeScope/releases/latest) to the root of the
 magnifier's USB drive, eject, unplug, and power it on — the same way the stock
 firmware updates itself. At boot the loader checks our added code against a hash
 and, if it doesn't match, keeps the factory behaviour, so a bad measuring-set
 payload falls back to a plain magnifier rather than a dead one. (That protects
 our part; it can't rescue a corrupt base image.)
 
-Frozen, checksummed copies of each release are in `releases/`.
+The latest release and its SHA256 checksum are on the [releases page](https://github.com/Jackv-makes/FreeScope/releases/latest).
 
 ## The measuring set
 
