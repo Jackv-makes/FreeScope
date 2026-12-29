@@ -18,9 +18,19 @@ ready-to-flash FreeScope image is in [releases](https://github.com/Jackv-makes/F
 
 ## Disclaimer
 
-I am not a firmware engineer and this is a hobby project. It has been checked against an emulator of the chip and flashed and used on a real unit, but it hasn't had much testing beyond my own, so treat it as rough. When I say the branding is stripped I mean "nothing I could find," not "nothing" — I can't promise I caught every byte. Use it at your own risk. Flashing replaces the firmware on your device; if it bricks or otherwise damages the magnifier, or causes any other problem, that is on you. I take no responsibility for any damage, loss or other issues, and I am under no obligation to provide support or to help you troubleshoot. The update path is the stock one (a file on the USB drive), and the loader falls back to the factory code if our part doesn't check out — but no promises.
+I am not a firmware engineer and this is a hobby project. It has been checked
+against an emulator of the chip and flashed and used on a real unit, but it
+hasn't had much testing beyond my own, so treat it as rough. When I say the
+branding is stripped I mean "nothing I could find," not "nothing" — I can't
+promise I caught every byte. Use it at your own risk. Flashing replaces the firmware on your device; if it
+bricks or otherwise damages the magnifier, or causes any other problem, that is
+on you. I take no responsibility for any damage, loss or other issues, and I am
+under no obligation to provide support or to help you troubleshoot. The update
+path is the stock one (a file on the USB drive), and the loader falls back to the
+factory code if our part doesn't check out — but no promises.
 
-The documentation and a lot of the code were written with AI help. I've gone over it, but if the text and the firmware disagree, trust the firmware.
+The documentation was written with AI help. I've gone
+over it, but if the text and the firmware disagree, trust the firmware.
 
 ## What you need
 
@@ -42,19 +52,18 @@ The latest release and its SHA256 checksum are on the [releases page](https://gi
 
 Everything is driven by the buttons the magnifier already has. **Up and Down**
 step through the tool menu and, once a tool is up, change its value — a quick
-double-tap in the same direction jumps a coarser step. **Hold Light** opens the
-menu and acts as OK: it picks the highlighted item, saves a calibration, or
-steps to the next centering border. You don't have to hold, though — rest on a
-menu item for about a second and a half and it confirms itself (View steps to
-the next look). A short Light tap still works the factory brightness, Photo takes
-photos, Video records, and a short press of Power switches the magnification
-(10x, 13x, 15x). With nothing of ours on screen, Up or Down opens the menu.
+double-tap in the same direction jumps a coarser step. **Tap Light** for OK: it
+picks the highlighted menu item, saves a calibration, or steps to the next
+centering border. The rest of the time a Light tap still works the factory
+brightness, and **holding Light** opens the menu. Photo takes photos, Video
+records, and a short press of Power switches the magnification (10x, 13x, 15x).
+With nothing of ours on screen, Up or Down opens the menu too.
 
-- **Ruler.** A millimetre scale across the picture. Hold Light to calibrate:
+- **Ruler.** A millimetre scale across the picture. Pick Calibrate first:
   two guides come up, set them exactly 1 mm apart against something you know and
   save. Calibration is per zoom level.
 - **Centering.** Measure each of the four borders in turn (put the dashed line
-  on the card edge, slide the solid line to the end of the border, hold Light
+  on the card edge, slide the solid line to the end of the border, tap Light
   for the next side). The result is a target with a dot showing where the print
   sits, plus the left/right and top/bottom ratios. The ratio needs no
   calibration.
@@ -68,7 +77,9 @@ photos, Video records, and a short press of Power switches the magnification
 ### Views
 
 The **View** menu item changes the picture itself, with or without a tool on
-top. Pick it again — or let it confirm itself — to step to the next look:
+top. Tap Light on it again to step to the next look. Photos are saved with the
+view that is on, at full size; go back to the normal look for a plain photo. The
+ruler and the other tools are not drawn into photos.
 
 - **Relief.** Shows only the changes from point to point, like a raking light
   across the surface, for scratches and dents.
@@ -83,8 +94,9 @@ top. Pick it again — or let it confirm itself — to step to the next look:
   White view it won't light up a whole pale card face, only white against the
   border. **This only works on a dark border** (black-bordered cards and the
   like); white fray on a light or white border is invisible to the camera, and
-  no amount of processing brings it back. It's the heaviest view, so if the live
-  picture lags, that's the one to blame.
+  no amount of processing brings it back. It can't tell a bright background from
+  white fray either, so put the card on something dark and dull, or the plain
+  edge of the card gets outlined too.
 
 ## In use
 
