@@ -1,5 +1,7 @@
 # FreeScope
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jackvmakes)
+
 <p align="center">
   <img src="docs/img/boot.jpg" alt="FreeScope booting on the magnifier" width="440">
 </p>
@@ -193,6 +195,12 @@ aren't there: no real depth or thickness, no UV light of its own, no raking ligh
 from a chosen angle (the Relief view fakes the look of one, it isn't real
 lighting), and no automatic grade. The tools and views are also only on the
 magnifier's own screen, not in the picture it sends as a USB webcam. The tools measure and highlight; the judgement is yours.
+
+## Support
+
+If FreeScope is useful to you, you can buy me a coffee:
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jackvmakes)
 
 ## Licensing
 
