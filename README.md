@@ -40,6 +40,16 @@ over it, but if the text and the firmware disagree, trust the firmware.
 - The magnifier. Plugging it into USB shows a small drive.
 - The `gp_cardvr_upgrade.bin` from [releases](https://github.com/Jackv-makes/FreeScope/releases/latest).
 
+### Where to buy
+
+- [AliExpress](https://s.click.aliexpress.com/e/_bRiBQ5gM)
+- [Alibaba](https://alibaba.com/x/B2tbYz?ck=pdp)
+
+I may earn a small commission if you buy through the AliExpress link.
+
+I've only tested FreeScope on my own unit. Sellers can change what's inside without
+changing the listing, so I can't promise every one will work.
+
 ## Flashing
 
 1. Plug the magnifier into USB and copy `gp_cardvr_upgrade.bin` to the root of
