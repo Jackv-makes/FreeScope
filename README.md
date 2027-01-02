@@ -47,7 +47,8 @@ over it, but if the text and the firmware disagree, trust the firmware.
 2. Eject the drive, unplug, and power the magnifier on. It updates itself, the
    same way the stock firmware does.
 3. Leave it alone until it's done. If the progress bar just sits there grey, plug
-   the USB cable back in. That got mine going.
+   the USB cable back in. If it still hasn't moved, turn the magnifier off and on a
+   few times. Both have got mine going. Don't cut the power once the bar is moving.
 
 Updating from an older FreeScope works the same way.
 
@@ -76,9 +77,10 @@ A few things worth knowing:
 
 - Tap Up or Down twice quickly in the same direction to jump a bigger step.
 - Ruler and Crosshair have nothing to adjust, so Up and Down open the menu there.
+- In the Gallery, hold Light to go back to the live picture.
 - In the White view with no tool up, Up and Down set the sensitivity instead. Hold
   Light to get to the menu.
-
+  
 ## The menu
 
 The menu wraps around, so going Up from the first item takes you to the last. In
@@ -155,8 +157,8 @@ photo. The ruler and the other tools are not drawn into photos.
 **Gallery** opens the magnifier's own photo viewer. On the stock firmware Up and
 Down open it from the live picture, but FreeScope uses those for the menu, so it
 has its own item now. It's the last one, so with no tool up you can press Up twice
-and tap Light. Inside it, Up and Down go through your photos, and Photo or Video
-takes you back to the live picture.
+and tap Light. Inside it, Up and Down go through your photos. Hold Light to leave
+and go back to the live picture. Photo and Video do that too.
 
 You can also plug the magnifier into a computer and copy the photos off its drive.
 
