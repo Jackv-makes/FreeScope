@@ -2,9 +2,9 @@
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jackvmakes)
 
-<p align="center">
-  <img src="docs/img/boot.jpg" alt="FreeScope booting on the magnifier" width="440">
-</p>
+https://github.com/user-attachments/assets/c87d685b-56a2-4b81-ac21-2d9adb470c84
+
+<sub>The video shows an earlier version, from before the Gallery was added.</sub>
 
 FreeScope is my own firmware for one of those little round-screen "card
 magnifiers," the 2.1-inch digital loupe sold under a pile of names (they're all
